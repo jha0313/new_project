@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/jaeha/Projects/new_project/.claude/hooks/pre-commit-check.sh",
+            "timeout": 180,
+            "statusMessage": "Pre-commit 검증 중..."
+          }
+        ]
+      }
+    ]
+  }
+}
